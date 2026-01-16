@@ -1,0 +1,1 @@
+Supabase dashboard par SQL Editor mein jayein, naya query tab kholen, code paste karein aur Run kar dein. Isse saare tables ban jayenge.
